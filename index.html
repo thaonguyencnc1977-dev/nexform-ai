@@ -51,6 +51,7 @@
 <script>
 document.querySelectorAll('[data-target]').forEach(el=>el.addEventListener('click',()=>{
  const target=el.dataset.target;
+ if(target==='create'){window.location.href='workspace.html';return;}
  if(target==='home'||target==='library'||target==='plans'){document.getElementById(target)?.scrollIntoView({behavior:'smooth'});return;}
  const labels={create:'Khu vực tạo mẫu AI',edit:'Khu vực chỉnh sửa bản vẽ',market:'Chợ mẫu thiết kế',community:'Thảo luận chung',messages:'Tin nhắn'};
  alert(labels[target]+' đang chờ triển khai. Đây chưa phải chức năng hoàn thiện.');
