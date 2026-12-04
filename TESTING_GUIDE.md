@@ -17,7 +17,7 @@ Repository: https://github.com/thaonguyencnc1977-dev/nexform-ai
 2. Nhập kích thước theo thứ tự rộng × dài × sâu (mm).
 3. Điều chỉnh độ nổi và mật độ lưới.
 4. Xoay, phóng to/thu nhỏ mô hình trong vùng xem trước.
-5. Dùng nút xuất STL để tải lưới tam giác.
+5. Chưa nghiệm thu xuất JDP ở bản hiện tại; không dùng STL thay thế cho JDP.
 
 Lưu ý: đây là mẫu relief tạo theo tham số, chưa phải chức năng AI chuyển ảnh/văn bản thành mô hình điêu khắc.
 
@@ -25,13 +25,9 @@ Lưu ý: đây là mẫu relief tạo theo tham số, chưa phải chức năng 
 
 | Định dạng | Trạng thái hiện tại |
 |---|---|
-| STL | Có mã xuất ASCII STL trong workspace; chưa xác nhận bằng phần mềm CAM/JDPaint hoặc máy CNC |
-| 3MF | Chưa có bộ xuất được tích hợp và kiểm thử trong workspace |
-| VSM (JDPaint) | Chưa có bộ đọc/ghi được xác minh |
-| JDP | Chưa có bộ đọc/ghi được xác minh |
-| ARTFROM (theo cách ghi tên người dùng yêu cầu) | Chưa có bộ đọc/ghi được xác minh; cần xác nhận định dạng/phiên bản phần mềm đích |
+| JDP (JDPaint 5.21) | Định dạng mục tiêu duy nhất. Đã nhận một file mẫu `PLT RONG.jdp` và kiểm tra chữ ký nhị phân; chưa có bộ ghi JDP hợp lệ hoặc kiểm thử mở lại trong JDPaint 5.21. |
 
-Không đổi phần mở rộng của STL thành 3MF, VSM, JDP hoặc ARTFROM. Việc đổi tên không chuyển đổi cấu trúc dữ liệu và có thể khiến phần mềm đích báo lỗi hoặc đọc sai.
+Không đổi phần mở rộng của định dạng khác thành `.JDP`. Việc đổi tên không chuyển đổi cấu trúc dữ liệu. NEXFORM AI chỉ được công bố xuất JDP sau khi file được JDPaint 5.21 mở lại thành công.
 
 ## 4. Danh sách kiểm tra khi nghiệm thu file
 
@@ -43,6 +39,6 @@ Không đổi phần mở rộng của STL thành 3MF, VSM, JDP hoặc ARTFROM. 
 - [ ] File được mở lại sau khi lưu/xuất, không chỉ kiểm tra tên file.
 - [ ] Chạy thử trên bản sao hoặc phôi thử an toàn trước khi gia công thật.
 
-## 5. Điều kiện để đánh dấu hỗ trợ một định dạng
+## 5. Điều kiện để đánh dấu hỗ trợ JDP
 
 Chỉ đánh dấu “đã hỗ trợ” sau khi có đặc tả hoặc thư viện phù hợp, bộ đọc/ghi thực sự, file mẫu hợp lệ và kiểm thử mở lại bằng phần mềm đích. Với định dạng độc quyền, cần file mẫu do người dùng cung cấp hoặc tài liệu kỹ thuật đáng tin cậy.
