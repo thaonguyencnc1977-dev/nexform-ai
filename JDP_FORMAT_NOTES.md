@@ -26,3 +26,10 @@ Keep each sample small and avoid unrelated artwork. If practical, also provide s
 
 ## Acceptance test
 A generated file may be labelled JDP only after JDPaint 5.21 opens it without an error, displays the intended geometry, and reports the expected dimensions. Re-saving and reopening the file should also be checked.
+
+
+## Public workflow research (2026-12-08)
+- A Vietnamese JDPaint 5.21 tutorial describes importing an STL through **File → Import → 3D Model…**, choosing **STL File (*.stl)**, then reconstructing the mesh in JDPaint. This supports an STL handoff workflow, not direct JDP serialization.
+- Public descriptions of JDPaint design editions state that projects are saved as `.jdp`; they do not publish a complete binary file specification or an official third-party JDP writer API.
+- Therefore the current workspace now exports a real STL intermediate for import into JDPaint. The user must save the imported project from JDPaint as `.JDP`. This must not be described as direct JDP export.
+- Direct .JDP writing remains blocked pending a vendor-published format/API or a documented supported conversion interface. Do not infer or fabricate the proprietary serialization.
