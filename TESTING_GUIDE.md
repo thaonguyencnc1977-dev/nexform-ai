@@ -17,10 +17,12 @@ Repository: https://github.com/thaonguyencnc1977-dev/nexform-ai
 2. Nhập kích thước theo thứ tự rộng × dài × sâu (mm).
 3. Điều chỉnh độ nổi và mật độ lưới.
 4. Xoay, phóng to/thu nhỏ mô hình trong vùng xem trước.
-5. Nhấn “Tải STL cho JDPaint” để tải mô hình STL trung gian.
-6. Trong JDPaint 5.21, chọn File → Import → 3D Model…, chọn loại STL File, nhập mô hình, kiểm tra kích thước rồi dùng chức năng Save/Save As của JDPaint để lưu dự án thành .JDP.
+5. Nhập tên mẫu và nhấn “Lưu mẫu”.
+6. Quay về trang chủ, mở “Tài sản của bạn”, kiểm tra mẫu xuất hiện; nhấn “Mở” để nạp lại thông số hoặc “Xóa” để xóa khỏi danh sách của trình duyệt.
+7. Nhấn “Tải STL cho JDPaint” để tải mô hình STL trung gian.
+8. Trong JDPaint 5.21, chọn File → Import → 3D Model…, chọn loại STL File, nhập mô hình, kiểm tra kích thước rồi dùng chức năng Save/Save As của JDPaint để lưu dự án thành .JDP.
 
-Lưu ý: đây là quy trình nhập STL rồi lưu bằng JDPaint, không phải NEXFORM AI tự ghi trực tiếp định dạng .JDP.
+Lưu ý: tài sản đang lưu bằng localStorage trên trình duyệt hiện tại, chưa đồng bộ tài khoản/cloud; đây là quy trình nhập STL rồi lưu bằng JDPaint, không phải NEXFORM AI tự ghi trực tiếp định dạng .JDP.
 
 Lưu ý: đây là mẫu relief tạo theo tham số, chưa phải chức năng AI chuyển ảnh/văn bản thành mô hình điêu khắc.
 
