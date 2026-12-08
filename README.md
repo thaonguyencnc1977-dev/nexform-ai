@@ -1,2 +1,21 @@
-# nexform-ai
-NEXFORM AI - AI 3D Design &amp; CNC
+# NEXFORM AI
+
+Nền tảng thiết kế 2D/3D và chuẩn bị mô hình cho quy trình CNC.
+
+## Trạng thái hiện tại
+Đây là nguyên mẫu đang phát triển, chưa phải sản phẩm hoàn chỉnh. Trang chủ và bộ dựng relief 3D chạy phía trình duyệt; bộ dựng có thể lưu cấu hình cục bộ và tải STL trung gian để nhập vào JDPaint 5.21.
+
+**Chưa có:** AI tạo phù điêu thực sự, backend, tài khoản, đồng bộ cloud, chợ thiết kế, nhắn tin, thanh toán, hệ thống điểm/đăng ký, và bộ ghi JDP trực tiếp đã được kiểm chứng.
+
+## Chạy thử
+Mở `index.html` trong trình duyệt. Vào khu vực tạo mẫu để mở `workspace.html`. Cần Internet để tải Three.js từ CDN. Tài sản được lưu trong localStorage của trình duyệt hiện tại; xóa dữ liệu trang web có thể làm mất tài sản này.
+
+## JDPaint 5.21
+NEXFORM AI hiện tải STL trung gian. Nhập STL trong JDPaint qua **File → Import → 3D Model… → STL File**, kiểm tra lưới/kích thước rồi lưu bằng JDPaint. Đây không phải xuất JDP trực tiếp.
+
+## Tài liệu
+- [Kế hoạch toàn dự án](PROJECT_PLAN.md)
+- [Hướng dẫn kiểm thử](TESTING_GUIDE.md)
+- [Ghi chú nghiên cứu JDP](JDP_FORMAT_NOTES.md)
+
+Mục tiêu thử nghiệm lần 2: Noel 2026.
