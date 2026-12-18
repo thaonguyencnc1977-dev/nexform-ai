@@ -7,6 +7,9 @@ Nền tảng thiết kế 2D/3D và chuẩn bị mô hình cho quy trình CNC.
 
 **Chưa có:** AI tạo phù điêu thực sự, backend, tài khoản, đồng bộ cloud, chợ thiết kế, nhắn tin, thanh toán, hệ thống điểm/đăng ký, và bộ ghi JDP trực tiếp đã được kiểm chứng.
 
+## Chính sách gói thành viên
+Đã ghi nhận đặc tả hủy gói trong 120 giờ (5 ngày) kể từ lúc thanh toán thành công: thu hồi ưu đãi và điểm còn lại có nguồn từ giao dịch đó; điểm đã tiêu phải được đối soát riêng. Chi tiết tại [SUBSCRIPTION_POLICY.md](SUBSCRIPTION_POLICY.md). Quy tắc hiện mới ở mức đặc tả, chưa tự động chạy vì repository chưa có backend, thanh toán và sổ cái điểm.
+
 ## Chạy thử
 Mở `index.html` trong trình duyệt. Vào khu vực tạo mẫu để mở `workspace.html`. Cần Internet để tải Three.js từ CDN. Tài sản được lưu trong localStorage của trình duyệt hiện tại; xóa dữ liệu trang web có thể làm mất tài sản này.
 
