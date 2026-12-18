@@ -15,6 +15,14 @@ Cho phép người dùng liên kết một tài khoản phụ huynh (Gmail mẹ)
 4. Ghi nhận thời điểm, hai account ID, trạng thái, phương thức xác nhận và nhật ký kiểm toán.
 5. Không cho phép một tài khoản con bị gắn với nhiều phụ huynh nếu chưa có quy tắc chia sẻ/ủy quyền rõ ràng.
 
+## Giới hạn số lượng tài khoản (quy định bắt buộc)
+- **Mỗi Gmail mẹ được liên kết tối đa 2 Gmail con.** Khi đã đủ 2 tài khoản con đang liên kết, hệ thống không cho gửi hoặc chấp nhận lời mời liên kết con thứ ba.
+- **Mỗi thiết bị được sử dụng tối đa 3 tài khoản Gmail khác nhau trên NEXFORM AI.** Tính theo các tài khoản Gmail đã xác minh và đăng nhập trên thiết bị đó, không chỉ số tài khoản đang đăng nhập cùng lúc.
+- Khi thiết bị đạt giới hạn, không cho thêm Gmail thứ tư trên thiết bị đó. Có quy trình hỗ trợ khi người dùng đổi/mất thiết bị hoặc cần gỡ một tài khoản cũ; yêu cầu xác minh chủ tài khoản và ghi nhật ký.
+- Việc nhận diện thiết bị phải dùng cơ chế quản lý thiết bị phía máy chủ và biện pháp chống lạm dụng phù hợp; không tuyên bố nhận diện tuyệt đối vì định danh thiết bị có thể bị thay đổi hoặc giả mạo.
+- Không tự động khóa tài khoản chỉ vì nhiều người trong gia đình dùng chung thiết bị; hiển thị cảnh báo và hướng dẫn xử lý trước khi từ chối thêm tài khoản.
+- Các giới hạn được kiểm tra ở backend trong lúc liên kết và đăng nhập, không chỉ giới hạn trên giao diện.
+ 
 ## Quyền của phụ huynh
 - Xem danh sách tài khoản con đã liên kết và trạng thái tài khoản.
 - Xem thời gian sử dụng tổng hợp, trạng thái gói, số dư điểm tổng quát và lịch sử giao dịch có liên quan đến thanh toán.
