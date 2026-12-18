@@ -66,6 +66,8 @@
 - [ ] Nhật ký hoạt động chỉ hiển thị dữ liệu cần thiết (đăng nhập, thay đổi gói, giao dịch, hành động quản lý); không cho phụ huynh đọc mật khẩu, email riêng, nội dung tin nhắn riêng hoặc tệp cá nhân của con theo mặc định.
 - [ ] Tài khoản con có thể xem rõ những dữ liệu nào đang được chia sẻ; thay đổi/hủy liên kết phải có xác thực và thông báo cho cả hai bên.
 - [ ] Phân quyền phía máy chủ cho mọi thao tác; không dựa vào việc ẩn nút trên giao diện. Ghi nhật ký mọi lần xem/thay đổi quyền.
+- [x] Đặc tả giới hạn: mỗi Gmail mẹ tối đa 2 Gmail con; mỗi thiết bị tối đa 3 Gmail khác nhau. Xem `PARENT_CHILD_ACCOUNTS.md`.
+- [ ] Triển khai kiểm tra giới hạn ở backend, quản lý thiết bị, luồng gỡ thiết bị và hỗ trợ khôi phục an toàn.
 
 ## Lộ trình thực hiện
 1. **Nền tảng và trải nghiệm cốt lõi:** hoàn thiện bộ dựng, lưu/mở mẫu, quản lý lỗi, tải ảnh và xử lý hình học.
