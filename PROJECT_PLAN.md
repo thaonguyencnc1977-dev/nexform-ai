@@ -50,6 +50,8 @@
 - [ ] Sổ cái điểm giao dịch, chống cộng/trừ trùng và lịch sử không thể sửa âm thầm.
 - [ ] Tích hợp cổng thanh toán thật; chỉ cộng số dư khi webhook đã xác minh.
 - [ ] Gói dịch vụ và quy tắc điểm phải được kiểm thử bằng thời gian giả lập.
+- [x] Đặc tả hủy gói trong 120 giờ: thu hồi ưu đãi và điểm còn lại phát sinh từ đúng giao dịch; điểm đã tiêu phải được đối soát riêng. Xem `SUBSCRIPTION_POLICY.md`.
+- [ ] Triển khai backend thực thi hủy gói/thu hồi bằng sổ cái điểm, webhook thanh toán xác minh và kiểm thử idempotency.
 - [ ] Bảng quản trị, phân quyền, lịch sử kiểm toán.
 - [ ] Chỉ quản trị viên được xem nhật ký kiểm duyệt theo phân quyền.
 - [ ] Không ghi nhận doanh thu từ lượt truy cập; chỉ ghi doanh thu đã xác nhận thực nhận.
